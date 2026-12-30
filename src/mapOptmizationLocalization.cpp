@@ -742,9 +742,9 @@ class mapOptimizationLocalization : public ParamServer {
         else
             saveMapDirectory = std::getenv("HOME") + req.destination;
         cout << "Save destination: " << saveMapDirectory << endl;
-        // create directory and remove old files;
-        // int unused = system((std::string("exec rm -r ") + saveMapDirectory).c_str());
-        // unused = system((std::string("mkdir -p ") + saveMapDirectory).c_str());
+        // create the directory if it is missing; files from an earlier save are
+        // overwritten in place and nothing else in the directory is removed
+        int unused = system((std::string("mkdir -p ") + saveMapDirectory).c_str());
         // save key frame transformations
         pcl::io::savePCDFileBinary(saveMapDirectory + "/trajectory.pcd", *cloudKeyPoses3D);
         pcl::io::savePCDFileBinary(saveMapDirectory + "/transformations.pcd", *cloudKeyPoses6D);
