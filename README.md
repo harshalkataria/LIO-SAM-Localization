@@ -1,6 +1,8 @@
 # LIO-SAM-Localization
 Estimate the odometry of a robot in pre-built map using LIO-SAM
 
+> **Maintenance status:** this repository is not actively maintained. Issues and pull requests may not get a response.
+
 ## Menu
   - [**CHANGELOG**](#changelog)
 
@@ -210,3 +212,4 @@ Most of the code is adapted from [LIO-SAM (IROS-2020)](./config/doc/paper.pdf) [
 ## Acknowledgement
 
   - LIO-SAM-Localization is based on LIO-SAM (Tixiao Shan, Brendan Englot, Drew Meyers, Wei Wang, Carlo Ratti, and Daniela Rus. LIO-SAM: Tightly-coupled Lidar Inertial Odometry via Smoothing and Mapping).
+  - The original LIO-SAM code is Copyright (c) 2020, Tixiao Shan, released under the BSD 3-Clause License. Both copyright notices are kept in [LICENSE](./LICENSE).
